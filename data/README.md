@@ -1,7 +1,6 @@
 # data/
 
-Raw data is **not** stored in this repository. The prepared BTS flight files total about 2 GB, beyond what GitHub
-should hold, and the full dataset already lives in the team's SQL Server database (`Spirit`).
+Raw data is **not** stored in this repository.
 
 - Where each file came from and how it was prepared: [docs/data_sources_and_reproduction.md](../docs/data_sources_and_reproduction.md)
 - Table and column definitions: [docs/data_dictionary.md](../docs/data_dictionary.md)
