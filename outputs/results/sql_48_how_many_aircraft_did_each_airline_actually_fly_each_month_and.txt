@@ -1,0 +1,18 @@
+SQL-48 — How many aircraft did each airline actually fly each month, and how hard was each aircraft used?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+    Ticker Month_Start  Active_Aircraft  Flights_per_Aircraft_per_Day
+0      AAL  2021-01-01              705                      1.737268
+1      AAL  2021-02-01              717                      1.599721
+2      AAL  2021-03-01              772                      1.978606
+3      AAL  2021-04-01              804                      2.154602
+4      AAL  2021-05-01              827                      2.356945
+..     ...         ...              ...                           ...
+255   ULCC  2026-01-01              175                      2.734562
+256   ULCC  2026-02-01              178                      2.977929
+257   ULCC  2026-03-01              180                      3.490143
+258   ULCC  2026-04-01              182                      3.350733
+259   ULCC  2026-05-01              163                      3.627152
+
+[260 rows x 4 columns]

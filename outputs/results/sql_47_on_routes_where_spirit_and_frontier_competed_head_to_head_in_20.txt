@@ -1,0 +1,31 @@
+SQL-47 — On routes where Spirit and Frontier competed head-to-head in 2024, who was more punctual?
+==================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+    Origin Destination  Spirit_Flights  Frontier_Flights  Spirit_Delay_Rate  \
+0      PHL         MCO             887              1688           0.210161   
+1      MCO         PHL             883              1690           0.287369   
+2      SJU         MCO            1091              1302           0.208059   
+3      MCO         SJU            1086              1303           0.233426   
+4      FLL         ATL            1815               402           0.431767   
+..     ...         ...             ...               ...                ...   
+97     MIA         BWI             247               315           0.190871   
+98     TPA         DFW             314               244           0.271241   
+99     MCO         STL             209               349           0.338383   
+100    DFW         TPA             315               243           0.200000   
+101    STL         MCO             208               347           0.324873   
+
+     Frontier_Delay_Rate More_Punctual  
+0               0.283454        Spirit  
+1               0.283636      Frontier  
+2               0.246081        Spirit  
+3               0.255868        Spirit  
+4               0.422976      Frontier  
+..                   ...           ...  
+97              0.166123      Frontier  
+98              0.333333        Spirit  
+99              0.149122      Frontier  
+100             0.287500        Spirit  
+101             0.224188      Frontier  
+
+[102 rows x 7 columns]

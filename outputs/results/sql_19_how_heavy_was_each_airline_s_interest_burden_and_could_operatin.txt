@@ -1,0 +1,69 @@
+SQL-19 — How heavy was each airline's interest burden, and could operating income cover it?
+===========================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker  Fiscal_Year  Interest_Expense_M  Interest_to_Revenue  \
+0     AAL         2020            1227.000             0.070773   
+1     AAL         2021            1800.000             0.060237   
+2     AAL         2022            1962.000             0.040065   
+3     AAL         2023            2145.000             0.040634   
+4     AAL         2024            1934.000             0.035675   
+5     AAL         2025            1716.000             0.031410   
+6    ALGT         2021              68.474             0.040092   
+7    ALGT         2022             115.711             0.050269   
+8    ALGT         2023             153.186             0.061034   
+9    ALGT         2024             156.443             0.062264   
+10   ALGT         2025             150.235             0.057637   
+11   SAVE         2011              24.781             0.023134   
+12   SAVE         2012               1.350             0.001024   
+13   SAVE         2013               0.214             0.000129   
+14   SAVE         2014               1.577             0.000816   
+15   SAVE         2015              20.279             0.009470   
+16   SAVE         2016              41.641             0.017934   
+17   SAVE         2017              57.148             0.021584   
+18   SAVE         2018              83.777             0.025211   
+19   SAVE         2019             101.350             0.026458   
+20   SAVE         2020             134.520             0.074320   
+21   SAVE         2021             155.611             0.048165   
+22   SAVE         2022             139.905             0.027603   
+23   SAVE         2023             169.191             0.031550   
+24   SAVE         2024             219.094             0.044591   
+25   SAVE         2025             208.529             0.054923   
+26   ULCC         2021              33.000             0.016019   
+27   ULCC         2022              21.000             0.006314   
+28   ULCC         2023              29.000             0.008080   
+29   ULCC         2024              36.000             0.009536   
+30   ULCC         2025              46.000             0.012352   
+
+    Interest_Coverage          Coverage_Flag  
+0           -8.493073  Cannot cover interest  
+1           -0.588333  Cannot cover interest  
+2            0.819062  Cannot cover interest  
+3            1.414452          Thin coverage  
+4            1.351603          Thin coverage  
+5            0.854895  Cannot cover interest  
+6            3.841969            Comfortable  
+7            0.792025  Cannot cover interest  
+8            1.442567          Thin coverage  
+9           -1.533952  Cannot cover interest  
+10           0.247392  Cannot cover interest  
+11           5.826319            Comfortable  
+12         128.881481            Comfortable  
+13        1319.121495            Comfortable  
+14         225.277743            Comfortable  
+15          25.105873            Comfortable  
+16          10.654427            Comfortable  
+17           6.803230            Comfortable  
+18           4.188668            Comfortable  
+19           4.943730            Comfortable  
+20          -3.774621  Cannot cover interest  
+21          -0.365488  Cannot cover interest  
+22          -4.280883  Cannot cover interest  
+23          -2.930162  Cannot cover interest  
+24          -5.045223  Cannot cover interest  
+25          -3.686346  Cannot cover interest  
+26          -3.545455  Cannot cover interest  
+27          -2.142857  Cannot cover interest  
+28          -0.103448  Cannot cover interest  
+29           1.611111          Thin coverage  
+30          -3.239130  Cannot cover interest

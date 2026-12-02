@@ -1,0 +1,69 @@
+SQL-18 — How dependent was each airline on non-ticket (fee) revenue versus passenger fares?
+===========================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker  Fiscal_Year  Passenger_Revenue_M  Non_Ticket_Revenue_M  \
+0     AAL         2020            14518.000              2819.000   
+1     AAL         2021            26063.000              3819.000   
+2     AAL         2022            44568.000              4403.000   
+3     AAL         2023            48512.000              4276.000   
+4     AAL         2024            49586.000              4625.000   
+5     AAL         2025            49643.000              4990.000   
+6    ALGT         2021             1578.436               129.474   
+7    ALGT         2022             2137.762               164.067   
+8    ALGT         2023             2324.397               185.460   
+9    ALGT         2024             2217.059               295.530   
+10   ALGT         2025             2324.348               282.231   
+11   SAVE         2011              689.650               381.536   
+12   SAVE         2012              782.792               535.596   
+13   SAVE         2013              986.018               668.367   
+14   SAVE         2014             1144.972               786.608   
+15   SAVE         2015             1169.338               972.125   
+16   SAVE         2016             1200.621              1121.335   
+17   SAVE         2017             1366.034              1281.632   
+18   SAVE         2018                  NaN                   NaN   
+19   SAVE         2019                  NaN                   NaN   
+20   SAVE         2020                  NaN                   NaN   
+21   SAVE         2021                  NaN                   NaN   
+22   SAVE         2022                  NaN                   NaN   
+23   SAVE         2023                  NaN                   NaN   
+24   SAVE         2024                  NaN                   NaN   
+25   SAVE         2025             3719.891                76.856   
+26   ULCC         2021             2000.000                60.000   
+27   ULCC         2022             3248.000                78.000   
+28   ULCC         2023             3509.000                80.000   
+29   ULCC         2024             3683.000                92.000   
+30   ULCC         2025             3598.000               126.000   
+
+    Passenger_Share  Non_Ticket_Share                     Reporting_Note  
+0          0.837400          0.162600                                     
+1          0.872197          0.127803                                     
+2          0.910090          0.089910                                     
+3          0.918997          0.081003                                     
+4          0.914685          0.085315                                     
+5          0.908663          0.091337                                     
+6          0.924192          0.075808                                     
+7          0.928723          0.071277                                     
+8          0.926107          0.073893                                     
+9          0.882380          0.117620                                     
+10         0.891724          0.108276                                     
+11         0.643819          0.356181                                     
+12         0.593749          0.406251                                     
+13         0.596003          0.403997                                     
+14         0.592764          0.407236                                     
+15         0.546046          0.453954                                     
+16         0.517073          0.482927                                     
+17         0.515939          0.484061                                     
+18              NaN               NaN  Not reported separately this year  
+19              NaN               NaN  Not reported separately this year  
+20              NaN               NaN  Not reported separately this year  
+21              NaN               NaN  Not reported separately this year  
+22              NaN               NaN  Not reported separately this year  
+23              NaN               NaN  Not reported separately this year  
+24              NaN               NaN  Not reported separately this year  
+25         0.979757          0.020243                                     
+26         0.970874          0.029126                                     
+27         0.976548          0.023452                                     
+28         0.977710          0.022290                                     
+29         0.975629          0.024371                                     
+30         0.966165          0.033835

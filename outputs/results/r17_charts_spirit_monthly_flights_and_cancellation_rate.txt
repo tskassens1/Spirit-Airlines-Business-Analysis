@@ -1,0 +1,11 @@
+R17 — Charts: Spirit monthly flights and cancellation rate
+==========================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+       Flights  Cancelled  Cancellation_Rate_%
+Month                                         
+2021    191361       5661                 2.96
+2022    232400       6973                 3.00
+2023    263871       4486                 1.70
+2024    261103       4998                 1.91
+2025    194515       2927                 1.50

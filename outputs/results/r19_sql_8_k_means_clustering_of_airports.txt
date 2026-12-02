@@ -1,0 +1,22 @@
+R19 · SQL-8 — K-means clustering of airports
+============================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+ k  Silhouette_Score  Inertia
+ 2             0.266  403.628
+ 3             0.230  330.269
+ 4             0.260  272.661
+ 5             0.214  238.334
+ 6             0.209  215.376
+
+Selected number of clusters: 2
+
+Cluster profiles:
+         Airports  Flights  Avg_Arrival_Delay  Avg_Departure_Delay  Avg_Taxi_Out  Cancellation_Rate  Delay_Rate
+Cluster                                                                                                        
+0              65  3868070              9.643               14.311        15.941              0.019       0.214
+1              54  3091131             16.281               20.276        15.496              0.022       0.262
+
+Airports in each cluster:
+Cluster 0: ABE, ABQ, ACY, ATW, AZA, BDL, BOS, BUR, BWI, CHS, CLT, CMH, DCA, DEN, DTW, FAT, FNT, GRR, HNL, ILM, IND, JAX, JFK, LAS, LAX, LGA, MCI, MKE, MSP, MSY, MYR, OAK, OGG, OKC, OMA, ONT, PDX, PGD, PHL, PHX, PIA, PIE, PIT, PSP, PVD, PVU, RDU, RIC, RNO, RSW, SAN, SAT, SEA, SFO, SJC, SLC, SMF, SNA, SRQ, STT, STX, TPA, TUL, TUS, TYS
+Cluster 1: ALB, ATL, AUS, AVL, BLV, BNA, BOI, BUF, BZN, CID, CLE, COS, CVG, DFW, DSM, EGE, ELP, EUG, EWR, EYW, FLL, FSD, GEG, GSO, GSP, IAD, IAH, ICT, ISP, JAC, LCK, LEX, MCO, MDT, MDW, MEM, MFE, MIA, MSN, ORD, ORF, PBI, PNS, PWM, ROC, SAV, SDF, SFB, SJU, STL, SYR, TTN, VPS, XNA

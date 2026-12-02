@@ -1,0 +1,21 @@
+R29 — Financial health charts: Altman Z-score, current ratio, debt-to-assets, days of cash
+==========================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Ticker                AAL       ALGT       SAVE      ULCC
+Fiscal_Year                                              
+2011                  NaN        NaN       Safe       NaN
+2012                  NaN        NaN       Safe       NaN
+2013                  NaN        NaN       Safe       NaN
+2014                  NaN        NaN       Safe       NaN
+2015                  NaN        NaN       Safe       NaN
+2016                  NaN        NaN       Safe       NaN
+2017                  NaN        NaN       Safe       NaN
+2018                  NaN        NaN       Safe       NaN
+2019                  NaN        NaN  Grey zone       NaN
+2020             Distress        NaN  Grey zone       NaN
+2021             Distress       Safe  Grey zone  Distress
+2022             Distress  Grey zone   Distress  Distress
+2023         Missing data  Grey zone   Distress  Distress
+2024             Distress   Distress   Distress  Distress
+2025             Distress   Distress   Distress  Distress

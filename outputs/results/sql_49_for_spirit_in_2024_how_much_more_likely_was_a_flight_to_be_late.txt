@@ -1,0 +1,7 @@
+SQL-49 — For Spirit in 2024, how much more likely was a flight to be late if the same aircraft's previous flight that day was late?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+                  Previous_Flight  Flights  Share_Late
+0  Previous flight late (15+ min)    41224    0.711066
+1         Previous flight on time   152536    0.149027

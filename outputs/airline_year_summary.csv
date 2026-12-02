@@ -1,0 +1,21 @@
+airline,ticker,year,flights,cancel_rate_pct,delay_rate_pct,avg_arrival_delay_min,revenue_usd_m,net_income_usd_m,net_margin_pct
+American Airlines,AAL,2021,736399,2.24,17.38,3.1,29882.0,-1993.0,-6.67
+American Airlines,AAL,2022,874145,2.96,22.56,10.1,48971.0,127.0,0.26
+American Airlines,AAL,2023,940531,1.06,23.04,12.3,52788.0,822.0,1.56
+American Airlines,AAL,2024,984306,1.55,26.13,15.3,54211.0,846.0,1.56
+American Airlines,AAL,2025,973653,1.82,25.71,13.7,54633.0,111.0,0.2
+Allegiant Air,ALGT,2021,115881,3.3,29.25,15.3,1707.91,151.85,8.89
+Allegiant Air,ALGT,2022,116877,3.52,34.12,19.5,2301.83,2.49,0.11
+Allegiant Air,ALGT,2023,115539,0.68,25.91,14.1,2509.86,117.6,4.69
+Allegiant Air,ALGT,2024,117210,1.72,21.67,9.7,2512.59,-240.24,-9.56
+Allegiant Air,ALGT,2025,130899,0.47,24.97,13.0,2606.58,-44.7,-1.71
+Spirit Airlines,SAVE,2021,191361,2.96,20.75,6.6,3230.78,-472.57,-14.63
+Spirit Airlines,SAVE,2022,232400,3.0,24.65,10.1,5068.45,-554.15,-10.93
+Spirit Airlines,SAVE,2023,263871,1.7,29.14,14.7,5362.55,-447.46,-8.34
+Spirit Airlines,SAVE,2024,261103,1.91,23.93,8.4,4913.42,-1229.49,-25.02
+Spirit Airlines,SAVE,2025,194515,1.5,21.41,6.6,3796.75,-2760.45,-72.71
+Frontier Airlines,ULCC,2021,137142,1.41,22.17,6.5,2060.0,-102.0,-4.95
+Frontier Airlines,ULCC,2022,155482,2.87,31.83,17.4,3326.0,-37.0,-1.11
+Frontier Airlines,ULCC,2023,177542,2.13,31.43,18.2,3589.0,-11.0,-0.31
+Frontier Airlines,ULCC,2024,208623,2.32,28.74,15.2,3775.0,85.0,2.25
+Frontier Airlines,ULCC,2025,198065,1.77,27.91,14.8,3724.0,-137.0,-3.68

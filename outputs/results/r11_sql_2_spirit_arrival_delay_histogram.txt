@@ -1,0 +1,5 @@
+R11 · SQL-2 — Spirit arrival-delay histogram
+============================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Observations: 1115980 mean: 9.6 sample std: 53.43 maximum: 1598.0

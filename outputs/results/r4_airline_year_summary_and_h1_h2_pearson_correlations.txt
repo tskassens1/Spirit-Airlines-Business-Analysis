@@ -1,0 +1,51 @@
+R4 — Airline-year summary and H1/H2 Pearson correlations
+========================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Airline-year summary:
+
+       Cancellation_Rate             Delay_Rate              On_Time_Rate  \
+                   count  mean   std      count   mean   std        count   
+Ticker                                                                      
+AAL                    5  1.93  0.72          5  22.97  3.50            5   
+ALGT                   5  1.94  1.43          5  27.19  4.73            5   
+SAVE                   5  2.22  0.71          5  23.98  3.32            5   
+ULCC                   5  2.10  0.55          5  28.42  3.88            5   
+
+                    Avg_Arrival_Delay              Revenue_Millions            \
+         mean   std             count   mean   std            count      mean   
+Ticker                                                                          
+AAL     77.03  3.50                 5  10.89  4.78                5  48097.00   
+ALGT    72.81  4.73                 5  14.33  3.56                5   2327.75   
+SAVE    76.02  3.32                 5   9.29  3.34                5   4474.39   
+ULCC    71.58  3.88                 5  14.44  4.64                5   3294.80   
+
+                 Net_Profit_Margin               Operating_Profit_Margin  \
+             std             count   mean    std                   count   
+Ticker                                                                     
+AAL     10424.20                 5  -0.62   3.45                       5   
+ALGT      363.99                 5   0.48   6.97                       5   
+SAVE      913.82                 5 -26.33  26.69                       5   
+ULCC      711.87                 5  -1.56   2.84                       5   
+
+                     
+         mean   std  
+Ticker               
+AAL      2.60  3.64  
+ALGT     4.01  9.27  
+SAVE   -13.11  8.43  
+ULCC    -1.92  2.92
+
+  Hypothesis                  X                  Y  N_airline_years  \
+0         H1  Cancellation_Rate  Net_Profit_Margin               20   
+1         H1         Delay_Rate  Net_Profit_Margin               20   
+2         H1  Cancellation_Rate   Revenue_Millions               20   
+3         H1         Delay_Rate   Revenue_Millions               20   
+4         H2       On_Time_Rate  Net_Profit_Margin               20   
+
+   Pearson_r  Expected  Direction_matches  
+0      0.117  Negative              False  
+1      0.385  Negative              False  
+2     -0.115  Negative               True  
+3     -0.279  Negative               True  
+4     -0.385  Positive              False

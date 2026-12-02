@@ -1,0 +1,25 @@
+SQL-11 — Operations joined to financials per airline-year
+=========================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+     Airline_Name Ticker  fiscal_year flights cancel_rate delay_rate avg_arr_delay   revenue_m net_income_m net_margin
+American Airlines    AAL         2021 736,399       2.24%     17.38%           3.1 $29,882.00M  -$1,993.00M     -6.67%
+American Airlines    AAL         2022 874,145       2.96%     22.56%          10.1 $48,971.00M     $127.00M      0.26%
+American Airlines    AAL         2023 940,531       1.06%     23.04%          12.3 $52,788.00M     $822.00M      1.56%
+American Airlines    AAL         2024 984,306       1.55%     26.13%          15.3 $54,211.00M     $846.00M      1.56%
+American Airlines    AAL         2025 973,653       1.82%     25.71%          13.7 $54,633.00M     $111.00M      0.20%
+    Allegiant Air   ALGT         2021 115,881       3.30%     29.25%          15.3  $1,707.91M     $151.85M      8.89%
+    Allegiant Air   ALGT         2022 116,877       3.52%     34.12%          19.5  $2,301.83M       $2.49M      0.11%
+    Allegiant Air   ALGT         2023 115,539       0.68%     25.91%          14.1  $2,509.86M     $117.60M      4.69%
+    Allegiant Air   ALGT         2024 117,210       1.72%     21.67%           9.7  $2,512.59M    -$240.24M     -9.56%
+    Allegiant Air   ALGT         2025 130,899       0.47%     24.97%          13.0  $2,606.58M     -$44.70M     -1.71%
+  Spirit Airlines   SAVE         2021 191,361       2.96%     20.75%           6.6  $3,230.78M    -$472.57M    -14.63%
+  Spirit Airlines   SAVE         2022 232,400       3.00%     24.65%          10.1  $5,068.45M    -$554.15M    -10.93%
+  Spirit Airlines   SAVE         2023 263,871       1.70%     29.14%          14.7  $5,362.55M    -$447.46M     -8.34%
+  Spirit Airlines   SAVE         2024 261,103       1.91%     23.93%           8.4  $4,913.42M  -$1,229.49M    -25.02%
+  Spirit Airlines   SAVE         2025 194,515       1.50%     21.41%           6.6  $3,796.75M  -$2,760.45M    -72.71%
+Frontier Airlines   ULCC         2021 137,142       1.41%     22.17%           6.5  $2,060.00M    -$102.00M     -4.95%
+Frontier Airlines   ULCC         2022 155,482       2.87%     31.83%          17.4  $3,326.00M     -$37.00M     -1.11%
+Frontier Airlines   ULCC         2023 177,542       2.13%     31.43%          18.2  $3,589.00M     -$11.00M     -0.31%
+Frontier Airlines   ULCC         2024 208,623       2.32%     28.74%          15.2  $3,775.00M      $85.00M      2.25%
+Frontier Airlines   ULCC         2025 198,065       1.77%     27.91%          14.8  $3,724.00M    -$137.00M     -3.68%

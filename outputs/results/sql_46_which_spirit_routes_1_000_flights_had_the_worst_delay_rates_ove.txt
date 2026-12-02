@@ -1,0 +1,15 @@
+SQL-46 — Which Spirit routes (1,000+ flights) had the worst delay rates over the whole period?
+==============================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+  Origin Destination  Flights  Delay_Rate  Cancellation_Rate
+0    MCO         BQN     1042    0.447316           0.032630
+1    AUS         EWR     1523    0.378023           0.045305
+2    FLL         ORD     5844    0.371553           0.017967
+3    BQN         MCO     1042    0.370517           0.035509
+4    MCO         SDF     1456    0.366455           0.023352
+5    FLL         LAX     1505    0.363636           0.011296
+6    MCO         ORD     4025    0.356174           0.024348
+7    FLL         ATL     9035    0.352238           0.017266
+8    MCO         DFW     4660    0.349845           0.025107
+9    BOS         SJU     1650    0.349747           0.039394

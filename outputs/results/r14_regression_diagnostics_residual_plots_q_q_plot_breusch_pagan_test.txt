@@ -1,0 +1,6 @@
+R14 — Regression diagnostics: residual plots, Q-Q plot, Breusch-Pagan test
+==========================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Breusch-Pagan test: LM = 78.3, p = 7.26e-17
+p < 0.05 means residual spread changes with the predictors (heteroskedasticity), which is why R13 reports HC3 robust standard errors.

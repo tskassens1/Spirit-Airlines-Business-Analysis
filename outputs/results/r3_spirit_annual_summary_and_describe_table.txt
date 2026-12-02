@@ -1,0 +1,56 @@
+R3 — Spirit annual summary and describe() table
+===============================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+    Year  Total_Flights  Cancelled_Flights  Cancellation_Rate  Delay_Rate  \
+10  2021         191361               5661               2.96       20.75   
+11  2022         232400               6973               3.00       24.65   
+12  2023         263871               4486               1.70       29.14   
+13  2024         261103               4998               1.91       23.93   
+14  2025         194515               2927               1.50       21.41   
+
+    On_Time_Rate  Avg_Departure_Delay  Avg_Arrival_Delay  SD_Arrival_Delay  \
+10         79.25                11.41               6.65             48.26   
+11         75.35                14.26              10.11             52.79   
+12         70.86                19.54              14.66             57.81   
+13         76.07                14.92               8.42             52.47   
+14         78.59                12.84               6.60             53.56   
+
+    Max_Arrival_Delay  Avg_Distance_Miles  Revenue_Millions  \
+10             1519.0             1022.35           3230.78   
+11             1598.0             1005.18           5068.45   
+12             1434.0             1002.03           5362.55   
+13             1421.0              959.26           4913.42   
+14             1245.0              939.36           3796.75   
+
+    Net_Income_Millions  Net_Profit_Margin  Operating_Profit_Margin  
+10              -472.57             -14.63                    -1.76  
+11              -554.15             -10.93                   -11.82  
+12              -447.46              -8.34                    -9.24  
+13             -1229.49             -25.02                   -22.50  
+14             -2760.45             -72.71                   -20.25
+
+Total Spirit flights in selected years: 1,143,250
+Spirit annual summary (one observation per year):
+
+       Cancellation_Rate  Delay_Rate  On_Time_Rate  Avg_Arrival_Delay  \
+count               5.00        5.00          5.00               5.00   
+mean                2.22       23.98         76.02               9.29   
+std                 0.71        3.32          3.32               3.34   
+min                 1.50       20.75         70.86               6.60   
+25%                 1.70       21.41         75.35               6.65   
+50%                 1.91       23.93         76.07               8.42   
+75%                 2.96       24.65         78.59              10.11   
+max                 3.00       29.14         79.25              14.66   
+
+       Revenue_Millions  Net_Profit_Margin  
+count              5.00               5.00  
+mean            4474.39             -26.33  
+std              913.82              26.69  
+min             3230.78             -72.71  
+25%             3796.75             -25.02  
+50%             4913.42             -14.63  
+75%             5068.45             -10.93  
+max             5362.55              -8.34
+
+Spirit average departure delay (flight-weighted): 14.92 minutes

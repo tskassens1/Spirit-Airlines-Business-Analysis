@@ -1,0 +1,37 @@
+R30 — Free cash flow and cost structure by airline
+==================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Ticker           AAL   ALGT   SAVE   ULCC
+Fiscal_Year                              
+2011             NaN    NaN  104.0    NaN
+2012             NaN    NaN   86.3    NaN
+2013             NaN    NaN  105.3    NaN
+2014             NaN    NaN  -41.9    NaN
+2015             NaN    NaN -228.3    NaN
+2016             NaN    NaN -352.6    NaN
+2017             NaN    NaN -366.8    NaN
+2018             NaN    NaN -277.2    NaN
+2019             NaN    NaN   94.4    NaN
+2020        -10885.0    NaN -779.3    NaN
+2021         -5279.0  -55.1 -143.6  149.0
+2022          2809.0 -188.4 -354.5 -232.0
+2023          3301.0 -298.8 -283.2 -351.0
+2024          3015.0  344.0 -294.5 -157.0
+2025          1205.0  169.3 -526.5 -624.0
+
+        Fuel_Share  Labor_Share  Maintenance_Share  Aircraft_Rent_Share  \
+Ticker                                                                    
+AAL           20.2         33.0                7.2                  2.3   
+ALGT          24.9         32.4                5.8                  1.4   
+SAVE          21.9         31.6                4.5                 12.0   
+ULCC          24.0         26.2                5.4                 19.3   
+
+        Landing_Fees_Share  
+Ticker                      
+AAL                    6.5  
+ALGT                   NaN  
+SAVE                   8.6  
+ULCC                   NaN
+
+Capex isn't reported on its usual line for: SAVE 2020, SAVE 2021, SAVE 2022, SAVE 2023, SAVE 2024 - the chart uses operating + all investing cash flow so every year stays comparable.

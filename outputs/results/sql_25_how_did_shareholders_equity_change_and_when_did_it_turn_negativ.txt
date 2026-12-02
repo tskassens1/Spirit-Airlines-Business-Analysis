@@ -1,0 +1,36 @@
+SQL-25 — How did shareholders' equity change, and when did it turn negative?
+============================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker  Fiscal_Year  Equity_M  Change_in_Equity_M    Equity_Status
+0     AAL         2020 -6867.000                 NaN  Negative equity
+1     AAL         2021 -7340.000            -473.000  Negative equity
+2     AAL         2022 -5799.000            1541.000  Negative equity
+3     AAL         2023       NaN                 NaN     Missing data
+4     AAL         2024 -3977.000                 NaN  Negative equity
+5     AAL         2025 -3727.000             250.000  Negative equity
+6    ALGT         2021  1223.552                 NaN         Positive
+7    ALGT         2022  1220.698              -2.854         Positive
+8    ALGT         2023  1328.560             107.862         Positive
+9    ALGT         2024  1089.392            -239.168         Positive
+10   ALGT         2025  1052.677             -36.715         Positive
+11   SAVE         2011   466.706                 NaN         Positive
+12   SAVE         2012   582.535             115.829         Positive
+13   SAVE         2013   769.117             186.582         Positive
+14   SAVE         2014  1003.075             233.958         Positive
+15   SAVE         2015  1225.310             222.235         Positive
+16   SAVE         2016  1394.607             169.297         Positive
+17   SAVE         2017  1777.081             382.474         Positive
+18   SAVE         2018  1928.504             151.423         Positive
+19   SAVE         2019  2261.332             332.828         Positive
+20   SAVE         2020  2249.695             -11.637         Positive
+21   SAVE         2021  2114.035            -135.660         Positive
+22   SAVE         2022  1571.651            -542.384         Positive
+23   SAVE         2023  1134.342            -437.309         Positive
+24   SAVE         2024   -80.134           -1214.476  Negative equity
+25   SAVE         2025 -2091.688           -2011.554  Negative equity
+26   ULCC         2021   530.000                 NaN         Positive
+27   ULCC         2022   509.000             -21.000         Positive
+28   ULCC         2023   507.000              -2.000         Positive
+29   ULCC         2024   604.000              97.000         Positive
+30   ULCC         2025   491.000            -113.000         Positive

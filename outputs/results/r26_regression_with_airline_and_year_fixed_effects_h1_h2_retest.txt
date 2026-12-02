@@ -1,0 +1,29 @@
+R26 — Regression with airline and year fixed effects (H1/H2 retest)
+===================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+                                    Model     Variable   n  \
+0        Net margin, all 20 airline-years   delay_rate  20   
+1        Net margin, all 20 airline-years  cancel_rate  20   
+2  Operating margin, all 20 airline-years   delay_rate  20   
+3  Operating margin, all 20 airline-years  cancel_rate  20   
+4       Net margin, excluding Spirit 2025   delay_rate  19   
+5       Net margin, excluding Spirit 2025  cancel_rate  19   
+
+   Margin change per +1 pt of rate (pts)  p-value  95% CI low  95% CI high  \
+0                                 1.8976   0.2098     -1.2566       5.0518   
+1                                -3.3301   0.6881    -21.2796      14.6195   
+2                                 0.9943   0.1281     -0.3409       2.3296   
+3                                 0.7815   0.8234     -6.8169       8.3799   
+4                                 0.8950   0.1194     -0.2815       2.0716   
+5                                -0.2905   0.9225     -6.8561       6.2751   
+
+   R-squared  
+0     0.6718  
+1     0.6718  
+2     0.7957  
+3     0.7957  
+4     0.8034  
+5     0.8034
+
+Airline fixed effects compare each airline with its own average; year fixed effects remove shocks that hit all four airlines in the same year (e.g. the 2021 pandemic recovery). With 20 observations and 10 parameters, treat the estimates as exploratory.

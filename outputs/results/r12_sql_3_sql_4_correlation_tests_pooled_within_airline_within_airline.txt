@@ -1,0 +1,41 @@
+R12 · SQL-3, SQL-4 — Correlation tests (pooled, within airline, within airline + year) and charts
+=================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+20 ticker-years
+ ticker
+AAL     5
+ALGT    5
+SAVE    5
+ULCC    5
+   hypothesis                   spec            x                   y   n  pearson_r  ci_low  ci_high  spearman_rho  p_one_sided  p_holm  supported
+0          H1                 Pooled  cancel_rate          net_margin  20      0.117  -0.343    0.532         0.033        0.689   1.000      False
+1          H1                 Pooled  cancel_rate           op_margin  20      0.106  -0.353    0.524         0.056        0.672   1.000      False
+2          H1                 Pooled  cancel_rate  revenue_per_flight  20     -0.123  -0.536    0.338        -0.171        0.303   1.000      False
+3          H1                 Pooled  cancel_rate         log_revenue  20     -0.098  -0.518    0.360        -0.083        0.340   1.000      False
+4          H1                 Pooled   delay_rate          net_margin  20      0.385  -0.069    0.707         0.519        0.953   1.000      False
+5          H1                 Pooled   delay_rate           op_margin  20      0.341  -0.119    0.681         0.403        0.930   1.000      False
+6          H1                 Pooled   delay_rate  revenue_per_flight  20     -0.277  -0.641    0.188        -0.135        0.118   0.827      False
+7          H1                 Pooled   delay_rate         log_revenue  20     -0.335  -0.677    0.127        -0.211        0.075   0.596      False
+8          H1         Within airline  cancel_rate          net_margin  20      0.271  -0.241    0.665         0.182        0.853   1.000      False
+9          H1         Within airline  cancel_rate           op_margin  20      0.319  -0.191    0.693         0.164        0.894   1.000      False
+10         H1         Within airline  cancel_rate  revenue_per_flight  20     -0.179  -0.607    0.330        -0.095        0.246   1.000      False
+11         H1         Within airline  cancel_rate         log_revenue  20     -0.243  -0.648    0.269        -0.278        0.174   1.000      False
+12         H1         Within airline   delay_rate          net_margin  20      0.374  -0.130    0.725         0.465        0.931   1.000      False
+13         H1         Within airline   delay_rate           op_margin  20      0.421  -0.074    0.750         0.415        0.954   1.000      False
+14         H1         Within airline   delay_rate  revenue_per_flight  20      0.447  -0.042    0.764         0.420        0.964   1.000      False
+15         H1         Within airline   delay_rate         log_revenue  20      0.535   0.074    0.808         0.462        0.987   1.000      False
+16         H1  Within airline + year  cancel_rate          net_margin  20      0.168  -0.422    0.658         0.182        0.709   1.000      False
+17         H1  Within airline + year  cancel_rate           op_margin  20      0.429  -0.160    0.793         0.311        0.928   1.000      False
+18         H1  Within airline + year  cancel_rate  revenue_per_flight  20     -0.051  -0.586    0.514        -0.117        0.434   1.000      False
+19         H1  Within airline + year  cancel_rate         log_revenue  20      0.294  -0.306    0.727         0.313        0.836   1.000      False
+20         H1  Within airline + year   delay_rate          net_margin  20      0.403  -0.190    0.781         0.412        0.914   1.000      False
+21         H1  Within airline + year   delay_rate           op_margin  20      0.597   0.069    0.864         0.459        0.984   1.000      False
+22         H1  Within airline + year   delay_rate  revenue_per_flight  20      0.031  -0.529    0.572        -0.146        0.541   1.000      False
+23         H1  Within airline + year   delay_rate         log_revenue  20      0.411  -0.180    0.785         0.398        0.919   1.000      False
+24         H2                 Pooled  ontime_rate          net_margin  20     -0.386  -0.708    0.068        -0.496        0.954   1.000      False
+25         H2                 Pooled  ontime_rate           op_margin  20     -0.343  -0.682    0.117        -0.383        0.931   1.000      False
+26         H2         Within airline  ontime_rate          net_margin  20     -0.395  -0.736    0.105        -0.517        0.942   1.000      False
+27         H2         Within airline  ontime_rate           op_margin  20     -0.446  -0.763    0.044        -0.481        0.964   1.000      False
+28         H2  Within airline + year  ontime_rate          net_margin  20     -0.395  -0.777    0.199        -0.417        0.909   1.000      False
+29         H2  Within airline + year  ontime_rate           op_margin  20     -0.604  -0.866   -0.079        -0.489        0.986   1.000      False

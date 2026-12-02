@@ -1,0 +1,40 @@
+SQL-51 — At what times of day and days of the week were Spirit flights most likely to be delayed?
+=================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Day_of_Week  Day_Num Departure_Window  Flights  Delay_Rate
+0       Sunday        1   1. Before 9 AM    44369    0.159846
+1       Sunday        1   2. 9 AM - 1 PM    36696    0.235542
+2       Sunday        1   3. 1 PM - 5 PM    37687    0.330384
+3       Sunday        1   4. 5 PM - 9 PM    42607    0.369831
+4       Sunday        1    5. After 9 PM    19119    0.352124
+5       Monday        2   1. Before 9 AM    44813    0.160527
+6       Monday        2   2. 9 AM - 1 PM    36845    0.223019
+7       Monday        2   3. 1 PM - 5 PM    37355    0.310226
+8       Monday        2   4. 5 PM - 9 PM    42065    0.346762
+9       Monday        2    5. After 9 PM    18522    0.325875
+10     Tuesday        3   1. Before 9 AM    39029    0.132528
+11     Tuesday        3   2. 9 AM - 1 PM    31690    0.170795
+12     Tuesday        3   3. 1 PM - 5 PM    31760    0.231978
+13     Tuesday        3   4. 5 PM - 9 PM    35242    0.263796
+14     Tuesday        3    5. After 9 PM    14914    0.252481
+15   Wednesday        4   1. Before 9 AM    37962    0.121982
+16   Wednesday        4   2. 9 AM - 1 PM    31526    0.165978
+17   Wednesday        4   3. 1 PM - 5 PM    31595    0.236689
+18   Wednesday        4   4. 5 PM - 9 PM    35659    0.272941
+19   Wednesday        4    5. After 9 PM    15323    0.252410
+20    Thursday        5   1. Before 9 AM    43970    0.132838
+21    Thursday        5   2. 9 AM - 1 PM    36457    0.202825
+22    Thursday        5   3. 1 PM - 5 PM    37512    0.302386
+23    Thursday        5   4. 5 PM - 9 PM    42312    0.345830
+24    Thursday        5    5. After 9 PM    19070    0.335141
+25      Friday        6   1. Before 9 AM    44823    0.151167
+26      Friday        6   2. 9 AM - 1 PM    36981    0.223170
+27      Friday        6   3. 1 PM - 5 PM    37417    0.316317
+28      Friday        6   4. 5 PM - 9 PM    42121    0.349045
+29      Friday        6    5. After 9 PM    18729    0.327943
+30    Saturday        7   1. Before 9 AM    41785    0.154154
+31    Saturday        7   2. 9 AM - 1 PM    34232    0.213701
+32    Saturday        7   3. 1 PM - 5 PM    34231    0.283486
+33    Saturday        7   4. 5 PM - 9 PM    38991    0.322254
+34    Saturday        7    5. After 9 PM    17043    0.310725

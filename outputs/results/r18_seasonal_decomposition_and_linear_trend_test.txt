@@ -1,0 +1,20 @@
+R18 — Seasonal decomposition and linear trend test
+==================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+       Seasonal effect (percentage points)
+Month                                     
+1                                     0.14
+2                                    -0.71
+3                                    -0.51
+4                                     1.70
+5                                    -0.84
+6                                    -0.06
+7                                    -0.11
+8                                     2.92
+9                                    -0.41
+10                                   -0.62
+11                                   -1.65
+12                                    0.15
+
+Linear trend: -0.028 percentage points per month (p = 0.181); over 59 months = -1.65 points

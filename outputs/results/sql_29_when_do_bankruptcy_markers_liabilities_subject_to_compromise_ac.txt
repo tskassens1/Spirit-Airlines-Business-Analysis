@@ -1,0 +1,69 @@
+SQL-29 — When do bankruptcy markers (liabilities subject to compromise, accumulated deficit) appear on the balance sheet?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker  Fiscal_Year  Retained_Earnings_M  \
+0     AAL         2020            -6664.000   
+1     AAL         2021            -8638.000   
+2     AAL         2022            -8511.000   
+3     AAL         2023            -7689.000   
+4     AAL         2024            -6843.000   
+5     AAL         2025            -6732.000   
+6    ALGT         2021             1167.475   
+7    ALGT         2022             1169.968   
+8    ALGT         2023             1265.420   
+9    ALGT         2024             1003.248   
+10   ALGT         2025              958.551   
+11   SAVE         2011              -29.308   
+12   SAVE         2012               79.152   
+13   SAVE         2013              256.070   
+14   SAVE         2014              481.534   
+15   SAVE         2015              798.754   
+16   SAVE         2016             1063.633   
+17   SAVE         2017             1484.239   
+18   SAVE         2018             1625.481   
+19   SAVE         2019             1955.187   
+20   SAVE         2020             1524.878   
+21   SAVE         2021             1058.369   
+22   SAVE         2022              504.219   
+23   SAVE         2023               56.755   
+24   SAVE         2024            -1172.740   
+25   SAVE         2025            -2832.669   
+26   ULCC         2021              159.000   
+27   ULCC         2022              122.000   
+28   ULCC         2023              111.000   
+29   ULCC         2024              196.000   
+30   ULCC         2025               59.000   
+
+    Liabilities_Subject_to_Compromise_M Bankruptcy_Flag         Deficit_Flag  
+0                                 0.000                  Accumulated deficit  
+1                                 0.000                  Accumulated deficit  
+2                                 0.000                  Accumulated deficit  
+3                                 0.000                  Accumulated deficit  
+4                                 0.000                  Accumulated deficit  
+5                                 0.000                  Accumulated deficit  
+6                                 0.000                                       
+7                                 0.000                                       
+8                                 0.000                                       
+9                                 0.000                                       
+10                                0.000                                       
+11                                0.000                  Accumulated deficit  
+12                                0.000                                       
+13                                0.000                                       
+14                                0.000                                       
+15                                0.000                                       
+16                                0.000                                       
+17                                0.000                                       
+18                                0.000                                       
+19                                0.000                                       
+20                                0.000                                       
+21                                0.000                                       
+22                                0.000                                       
+23                                0.000                                       
+24                             1635.104   In Chapter 11  Accumulated deficit  
+25                             5983.485   In Chapter 11  Accumulated deficit  
+26                                0.000                                       
+27                                0.000                                       
+28                                0.000                                       
+29                                0.000                                       
+30                                0.000

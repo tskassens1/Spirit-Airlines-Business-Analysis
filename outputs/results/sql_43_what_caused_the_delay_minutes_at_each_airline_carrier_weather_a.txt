@@ -1,0 +1,15 @@
+SQL-43 — What caused the delay minutes at each airline (carrier, weather, air traffic system, security, late aircraft)?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+  Ticker  Carrier_Share  Weather_Share  NAS_Share  Security_Share  \
+0    AAL       0.352339       0.053130   0.141158        0.001931   
+1   ALGT       0.310685       0.091418   0.190135        0.003684   
+2   SAVE       0.280057       0.035193   0.391219        0.007184   
+3   ULCC       0.293741       0.025207   0.193195        0.000000   
+
+   Late_Aircraft_Share  
+0             0.451443  
+1             0.404078  
+2             0.286347  
+3             0.487857

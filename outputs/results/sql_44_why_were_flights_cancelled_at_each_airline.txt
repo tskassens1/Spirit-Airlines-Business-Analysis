@@ -1,0 +1,35 @@
+SQL-44 — Why were flights cancelled at each airline?
+====================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker  Cancellation_Reason  Cancelled_Flights  \
+0     AAL              Weather              70452   
+1     AAL              Carrier              22359   
+2     AAL  National Air System               4436   
+3     AAL             Security                252   
+4    ALGT              Carrier               5592   
+5    ALGT              Weather               4782   
+6    ALGT  National Air System               1147   
+7    ALGT             Security                342   
+8    SAVE              Weather              17116   
+9    SAVE              Carrier               9275   
+10   SAVE  National Air System               2147   
+11   SAVE             Security                 32   
+12   ULCC              Weather              10148   
+13   ULCC              Carrier              10098   
+
+    Share_of_Airline_Cancellations  
+0                         0.722592  
+1                         0.229325  
+2                         0.045498  
+3                         0.002585  
+4                         0.471382  
+5                         0.403102  
+6                         0.096687  
+7                         0.028829  
+8                         0.599090  
+9                         0.324641  
+10                        0.075149  
+11                        0.001120  
+12                        0.501235  
+13                        0.498765

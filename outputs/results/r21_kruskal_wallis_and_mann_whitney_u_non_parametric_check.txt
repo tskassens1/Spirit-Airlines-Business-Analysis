@@ -1,0 +1,22 @@
+R21 — Kruskal-Wallis and Mann-Whitney U (non-parametric check)
+==============================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+            Flights   Mean  Median   P75   P90
+Airline_ID                                    
+AA          4410783  11.33    -5.0  12.0  52.0
+F9           856910  14.75    -3.0  20.0  67.0
+G4           583467  14.27    -3.0  17.0  59.0
+NK          1115980   9.60    -5.0  14.0  54.0
+
+Kruskal-Wallis H = 315.4, p = 4.73e-68  (n = 200,000)
+
+  Comparison             U  p (raw)  P(Spirit delay > other)  Rank-biserial r  \
+0   NK vs AA  1.255322e+09   0.2436                   0.5021           0.0043   
+1   NK vs F9  1.209767e+09   0.0000                   0.4839          -0.0322   
+2   NK vs G4  1.185370e+09   0.0000                   0.4741          -0.0517   
+
+   p (Holm)  Significant at 0.05  
+0    0.2436                False  
+1    0.0000                 True  
+2    0.0000                 True

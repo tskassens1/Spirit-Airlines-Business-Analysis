@@ -1,0 +1,28 @@
+R20 · SQL-9 — One-way ANOVA and Tukey HSD
+=========================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Descriptive statistics by airline:
+              count    mean     std
+Airline_ID                         
+AA          4410783  11.331  77.333
+F9           856910  14.753  70.379
+G4           583467  14.266  74.753
+NK          1115980   9.601  53.433
+
+ANOVA F-statistic: 12.5589
+ANOVA p-value: 3.3367e-08
+Significant at alpha = 0.05: True
+
+Tukey HSD results:
+Multiple Comparison of Means - Tukey HSD, FWER=0.05 
+====================================================
+group1 group2 meandiff p-adj   lower   upper  reject
+----------------------------------------------------
+    AA     F9   2.0326 0.1954 -0.6042  4.6694  False
+    AA     G4   1.0903 0.7125 -1.5465  3.7271  False
+    AA     NK  -3.8272 0.0011  -6.464 -1.1904   True
+    F9     G4  -0.9423 0.7952 -3.5791  1.6945  False
+    F9     NK  -5.8598    0.0 -8.4966  -3.223   True
+    G4     NK  -4.9175    0.0 -7.5543 -2.2807   True
+----------------------------------------------------

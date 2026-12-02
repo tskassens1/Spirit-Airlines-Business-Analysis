@@ -1,0 +1,18 @@
+SQL-50 — How did monthly flight volume trend for each airline (3-month moving average and change vs. same month last year)?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+    Ticker Month_Start  Flights  Moving_Avg_3M  YoY_Change
+0      AAL  2021-01-01    38226   38226.000000         NaN
+1      AAL  2021-02-01    34256   36241.000000         NaN
+2      AAL  2021-03-01    47648   40043.333333         NaN
+3      AAL  2021-04-01    52305   44736.333333         NaN
+4      AAL  2021-05-01    61032   53661.666666         NaN
+..     ...         ...      ...            ...         ...
+255   ULCC  2026-01-01    15382   16384.333333   -0.009275
+256   ULCC  2026-02-01    15056   15720.666666   -0.024870
+257   ULCC  2026-03-01    20119   16852.333333    0.067547
+258   ULCC  2026-04-01    18540   17905.000000    0.062403
+259   ULCC  2026-05-01    18423   19027.333333    0.148853
+
+[260 rows x 5 columns]

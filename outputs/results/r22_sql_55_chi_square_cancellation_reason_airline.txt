@@ -1,0 +1,31 @@
+R22 · SQL-55 — Chi-square: cancellation reason × airline
+========================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Reason  Carrier  National Air System  Security  Weather
+Ticker                                                 
+AAL       22359                 4436       252    70452
+ALGT       5592                 1147       342     4782
+SAVE       9275                 2147        32    17116
+ULCC      10098                    0         0    10148
+
+Reason  Carrier (%)  National Air System (%)  Security (%)  Weather (%)
+Ticker                                                                 
+AAL            22.9                      4.5           0.3         72.3
+ALGT           47.1                      9.7           2.9         40.3
+SAVE           32.5                      7.5           0.1         59.9
+ULCC           49.9                      0.0           0.0         50.1
+
+Chi-square = 12,247.0, df = 9, p = 0, Cramér's V = 0.161
+Cramér's V: ~0.1 small, ~0.3 medium, ~0.5 large association
+
+Spirit: share of cancellations by reason and year (%)
+
+Reason  Carrier  National Air System  Security  Weather
+Year                                                   
+2021       71.8                  6.3       0.4     21.5
+2022       23.4                  3.8       0.0     72.9
+2023       21.1                 13.4       0.2     65.3
+2024       17.4                  6.5       0.0     76.1
+2025       11.9                 15.2       0.1     72.9
+2026       40.1                  4.6       0.0     55.4

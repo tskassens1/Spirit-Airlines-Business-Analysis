@@ -1,0 +1,27 @@
+SQL-45 — What were Spirit's 10 busiest routes in 2024, and how punctual were they?
+==================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+  Origin Destination                                     Origin_Airport  \
+0    ATL         FLL  Atlanta, GA: Hartsfield-Jackson Atlanta Intern...   
+1    FLL         ATL  Fort Lauderdale, FL: Fort Lauderdale-Hollywood...   
+2    EWR         FLL           Newark, NJ: Newark Liberty International   
+3    FLL         EWR  Fort Lauderdale, FL: Fort Lauderdale-Hollywood...   
+4    MCO         EWR                 Orlando, FL: Orlando International   
+5    EWR         MCO           Newark, NJ: Newark Liberty International   
+6    SMF         LAS           Sacramento, CA: Sacramento International   
+7    LAS         SMF            Las Vegas, NV: Harry Reid International   
+8    LAS         LAX            Las Vegas, NV: Harry Reid International   
+9    LAX         LAS         Los Angeles, CA: Los Angeles International   
+
+                                 Destination_Airport  Flights  Delay_Rate  
+0  Fort Lauderdale, FL: Fort Lauderdale-Hollywood...     1816    0.302299  
+1  Atlanta, GA: Hartsfield-Jackson Atlanta Intern...     1815    0.431767  
+2  Fort Lauderdale, FL: Fort Lauderdale-Hollywood...     1570    0.240861  
+3           Newark, NJ: Newark Liberty International     1563    0.296997  
+4           Newark, NJ: Newark Liberty International     1414    0.249454  
+5                 Orlando, FL: Orlando International     1411    0.212032  
+6            Las Vegas, NV: Harry Reid International     1385    0.195747  
+7           Sacramento, CA: Sacramento International     1383    0.188140  
+8         Los Angeles, CA: Los Angeles International     1381    0.213090  
+9            Las Vegas, NV: Harry Reid International     1380    0.217771

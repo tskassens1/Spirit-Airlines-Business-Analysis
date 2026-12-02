@@ -1,0 +1,18 @@
+SQL-53 — At Spirit's five busiest airports, what share of the four carriers' flights did each airline operate each year?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+    Origin  Year Ticker  Flights  Share_of_4_Carriers
+0      ATL  2021   SAVE     8811             0.411575
+1      ATL  2021    AAL     7151             0.334034
+2      ATL  2021   ULCC     5446             0.254391
+3      ATL  2022   SAVE    10231             0.414429
+4      ATL  2022   ULCC     7691             0.311540
+..     ...   ...    ...      ...                  ...
+99     MCO  2025   ALGT      382             0.006909
+100    MCO  2026    AAL     8547             0.372938
+101    MCO  2026   ULCC     8320             0.363033
+102    MCO  2026   SAVE     5867             0.256000
+103    MCO  2026   ALGT      184             0.008029
+
+[104 rows x 5 columns]

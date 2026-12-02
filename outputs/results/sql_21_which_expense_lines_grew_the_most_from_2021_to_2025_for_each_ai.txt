@@ -1,0 +1,29 @@
+SQL-21 — Which expense lines grew the most from 2021 to 2025 for each airline?
+==============================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+   Ticker   Expense_Line   FY2021_M   FY2025_M  Growth_2021_2025
+0     AAL    Maintenance   1979.000   3844.000          0.942395
+1     AAL           Fuel   6792.000  10718.000          0.578033
+2     AAL          Labor  11817.000  17566.000          0.486502
+3     AAL   Landing fees   2619.000   3476.000          0.327224
+4     AAL   Depreciation   2019.000   1890.000         -0.063893
+5     AAL  Aircraft rent   1425.000   1220.000         -0.143860
+6    ALGT          Labor    484.573    833.017          0.719074
+7    ALGT  Aircraft rent     21.242     36.488          0.717729
+8    ALGT           Fuel    440.235    639.731          0.453158
+9    ALGT    Maintenance    105.943    149.938          0.415270
+10   ALGT   Depreciation    181.035    249.185          0.376447
+11   ALGT   Landing fees        NaN        NaN               NaN
+12   SAVE  Aircraft rent    246.601    548.515          1.224302
+13   SAVE          Labor   1065.461   1441.207          0.352660
+14   SAVE    Maintenance    159.502    207.097          0.298398
+15   SAVE   Landing fees    315.999    391.484          0.238877
+16   SAVE           Fuel    913.945    998.949          0.093008
+17   SAVE   Depreciation    297.211    245.097         -0.175343
+18   ULCC   Depreciation     38.000     91.000          1.394737
+19   ULCC    Maintenance    119.000    209.000          0.756303
+20   ULCC          Labor    616.000   1016.000          0.649351
+21   ULCC           Fuel    575.000    929.000          0.615652
+22   ULCC  Aircraft rent    530.000    748.000          0.411321
+23   ULCC   Landing fees        NaN        NaN               NaN

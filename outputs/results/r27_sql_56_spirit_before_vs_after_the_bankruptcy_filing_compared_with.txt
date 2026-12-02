@@ -1,0 +1,18 @@
+R27 · SQL-56 — Spirit before vs. after the bankruptcy filing, compared with Frontier
+====================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+  Airline       Metric  Before (mean daily)  After (mean daily)  Change  \
+0    SAVE   Delay_Rate               0.2374              0.2068 -0.0307   
+1    SAVE  Cancel_Rate               0.0214              0.0123 -0.0091   
+2    ULCC   Delay_Rate               0.2961              0.2809 -0.0151   
+3    ULCC  Cancel_Rate               0.0259              0.0156 -0.0103   
+
+   Welch t  p-value  Days before  Days after  
+0  -3.2222   0.0014          270         270  
+1  -2.9431   0.0034          270         270  
+2  -1.7225   0.0856          270         270  
+3  -3.6444   0.0003          270         270
+
+Difference-in-differences (Delay_Rate): Spirit's change minus Frontier's change = -1.55 percentage points (95% CI -4.09 to +0.99), p = 0.232
+Difference-in-differences (Cancel_Rate): Spirit's change minus Frontier's change = +0.12 percentage points (95% CI -0.70 to +0.94), p = 0.772

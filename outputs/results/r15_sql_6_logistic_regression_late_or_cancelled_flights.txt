@@ -1,0 +1,48 @@
+R15 · SQL-6 — Logistic regression: late or cancelled flights
+============================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Connection OK
+283,916 flights pulled | late or cancelled: 25.9%
+
+Train rows: 227,132 | Test rows: 56,784 | Late/cancelled rate: 25.9%
+ROC AUC: 0.648   (0.5 = coin flip, 1.0 = perfect)
+Baseline accuracy (always predict on-time): 74.1%
+
+Threshold 0.50: accuracy 74.2% | caught 1.9% of late/cancelled flights | false alarms 0.6% of on-time flights
+                      Predicted on-time Predicted late/cancelled
+Actual on-time                   41,866                      238
+Actual late/cancelled            14,395                      285
+
+Threshold 0.26: accuracy 59.1% | caught 64.0% of late/cancelled flights | false alarms 42.6% of on-time flights
+                      Predicted on-time Predicted late/cancelled
+Actual on-time                   24,183                   17,921
+Actual late/cancelled             5,281                    9,399
+
+TOP 25 FACTORS (odds ratio > 1 = more likely late/cancelled)
+                                 odds_ratio  ci_low  ci_high p_value
+dep_period = 17-20 evening            2.916   2.830    3.006  <0.001
+dep_period = 21-23 night              2.549   2.449    2.652  <0.001
+dep_period = 12-16 afternoon          2.231   2.167    2.298  <0.001
+month = 7                             2.093   2.000    2.191  <0.001
+dep_period = 00-04 overnight          2.004   1.760    2.282  <0.001
+month = 6                             1.973   1.884    2.067  <0.001
+month = 8                             1.661   1.585    1.741  <0.001
+airline = SAVE                        1.571   1.482    1.666  <0.001
+dep_period = 09-11 late morning       1.462   1.413    1.513  <0.001
+month = 5                             1.459   1.391    1.531  <0.001
+maintenance_cost_share_z              1.456   1.392    1.522  <0.001
+origin_grp = DFW                      1.387   1.343    1.433  <0.001
+day_of_week = Sunday                  1.385   1.334    1.438  <0.001
+airline = ALGT                        1.374   1.315    1.435  <0.001
+day_of_week = Friday                  1.362   1.312    1.414  <0.001
+month = 12                            1.357   1.293    1.424  <0.001
+month = 3                             1.333   1.270    1.399  <0.001
+month = 4                             1.331   1.267    1.397  <0.001
+day_of_week = Monday                  1.308   1.259    1.358  <0.001
+day_of_week = Thursday                1.307   1.259    1.357  <0.001
+origin_grp = PHX                      0.777   0.736    0.821  <0.001
+airline = ULCC                        1.276   1.224    1.330  <0.001
+origin_grp = ORD                      1.265   1.204    1.329  <0.001
+month = 1                             1.255   1.193    1.320  <0.001
+origin_grp = MIA                      1.246   1.188    1.306  <0.001

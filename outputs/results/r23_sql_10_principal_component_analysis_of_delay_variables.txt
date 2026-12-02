@@ -1,0 +1,23 @@
+R23 · SQL-10 — Principal component analysis of delay variables
+==============================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Flights analyzed: 174137
+
+Variables used:
+['Arrival_Delay', 'Departure_Delay', 'Taxi_Out']
+
+Variance Explained:
+
+  Principal Component  Variance Explained (%)  Cumulative Variance (%)
+0                 PC1                  66.657                   66.657
+1                 PC2                  32.838                   99.495
+2                 PC3                   0.505                  100.000
+
+
+PCA Component Loadings:
+
+                    PC1     PC2     PC3
+Arrival_Delay    0.7038 -0.0448  0.7090
+Departure_Delay  0.6955 -0.1602 -0.7004
+Taxi_Out         0.1450  0.9861 -0.0816

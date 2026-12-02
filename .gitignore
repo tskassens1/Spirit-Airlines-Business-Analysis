@@ -1,0 +1,23 @@
+# Raw data stays out of the repo (see data/README.md)
+data/raw/
+*.csv
+!outputs/*.csv
+
+# Credentials and local settings
+.env
+*.env
+config.local.*
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*

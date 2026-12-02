@@ -1,0 +1,12 @@
+R28 · SQL-57 — Delay propagation along each aircraft's day
+==========================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+Flights analysed: 255,633 | flights with an earlier leg the same day: 193,760
+
+                             Flights  Share_Late
+Previous leg on time          152536       0.149
+Previous leg late (15+ min)    41224       0.711
+
+Relative risk: a flight is 4.8x as likely to be late when the same aircraft's previous flight was late.
+Each minute of previous-leg arrival delay adds 0.66 minutes to the next departure (R² = 0.318).

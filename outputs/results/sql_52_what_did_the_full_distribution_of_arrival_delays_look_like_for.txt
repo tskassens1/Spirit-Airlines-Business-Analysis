@@ -1,0 +1,9 @@
+SQL-52 — What did the full distribution of arrival delays look like for each airline in 2024 (median, 75th, 90th, 99th percentile)?
+====================================================================================================
+(Saved output from notebooks/Spirit_Notebook.ipynb)
+
+  Ticker  Median_Delay  P75_Delay  P90_Delay  P99_Delay
+0    AAL          -4.0       16.0       62.0      301.0
+1   ALGT          -8.0       10.0       50.0      278.0
+2   SAVE          -6.0       13.0       55.0      219.0
+3   ULCC          -4.0       20.0       68.0      270.0
